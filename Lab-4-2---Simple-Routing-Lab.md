@@ -16,7 +16,7 @@ Because each port is different, you need to use a different address for each.
 
 **How do you enter simulation mode in Packet Tracer?**
 
-On the bottom right hand corner, there is a button that says Simulation, click it, you should see a panel - click the Show all/None button, click the Edit Filters button and check for the ICMP bar in the IPv4 tab that appears, ping PC1 from PC0, the ping should appear in the simulation window, click the arrow/play button until the packet(s) get to PC1.
+On the bottom right hand corner, there is a button that says Simulation, click it, you should see a panel - click the Show all/None button, click the Edit Filters button and check for the ICMP bar in the IPv4 tab that appears, ping PC1 from PC0, the ping should appear in the simulation window, click the arrow/play (>|) button until the packet(s) get to PC1.
 
 **How do you set which types of packets you want to see in Simulation Mode?**
 
